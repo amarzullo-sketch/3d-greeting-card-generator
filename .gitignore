@@ -1,3 +1,6 @@
-.env
+output/
 __pycache__/
-output/_tmp*/
+*.pyc
+.env
+generated_results.csv
+cards.csv
